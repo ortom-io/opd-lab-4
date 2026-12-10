@@ -1,0 +1,57 @@
+# Unreal Engine 5 .gitignore (based on GitHub's UnrealEngine.gitignore)
+
+# Engine / Build artifacts (обязательно исключаются по методичке)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Builds/
+
+# IDE & Project Files (генерируются локально под каждую ОС)
+.vs/
+.vscode/
+.idea/
+.ignore
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+Makefile
+CMakeLists.txt
+compile_commands.json
+
+# Compiled Object & Binary files
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.mod
+*.smod
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.pdb
+*.dSYM
+
+# Crash reports & logs
+*.log
+*.dmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
