@@ -13,6 +13,10 @@ cd opd-lab-4
 git lfs pull
 ```
 
+Активация локальных Git Hooks, Git LFS и Submodules:
+- **Linux / macOS / Git Bash:** `./setup.sh`
+- **Windows (PowerShell):** `.\setup.ps1`
+
 ## Документация
 - [Архитектура прототипа](docs/architecture.md)
 - [История изменений (Changelog)](docs/changelog.md)
