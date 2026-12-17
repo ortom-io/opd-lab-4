@@ -13,7 +13,10 @@
 | `Config/*.ini` | Конфигурация движка, ввода, редактора и игры | Текст (Git) |
 | `Source/OPD_Lab4/` | Исходный код C++ и правила сборки (`*.cpp`, `*.h`, `*.cs`) | Текст (Git) |
 | `Content/` | Бинарные ассеты (`*.uasset`) и уровни (`*.umap`) | **Git LFS** |
-| `docs/` | Документация проекта в Markdown | Текст (Git) |
+| `ContentSharedAssets/` | Общая библиотека ассетов (`opd-lab-4-shared-assets`) | **Git Submodule** (`mode 160000`) |
+| `.githooks/` | Кроссплатформенный хук `pre-commit` (`#!/bin/sh`, `LF`) и LFS-хуки | Текст (Git) |
+| `setup.sh`, `setup.ps1` | Скрипты локальной активации хуков, Git LFS и сабмодулей | Текст (Git) |
+| `docs/` | Документация проекта в Markdown (`architecture.md`, `changelog.md`) | Текст (Git) |
 
 Служебные и генерируемые директории (`Binaries/`, `Intermediate/`, `Saved/`, `DerivedDataCache/`, `Builds/`, `.vs/`, `.vscode/`, `*.sln`, `Makefile`) исключены через `.gitignore`.
 
